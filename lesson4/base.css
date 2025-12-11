@@ -38,3 +38,68 @@ body {
 }
 
 /* 上の部分は気にせずここから書く */
+
+.content {
+  width: 750px;
+  height: 500px;
+  border: 1px solid black;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.block-red {
+  width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.block-blue {
+  width: 250px;
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+
+.block-green {
+  display: flex;
+  align-items: flex-start;
+  width: 250px;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.block-red {
+  background-color: red;
+}
+
+.block-blue {
+  background-color: blue;
+}
+
+.block-green {
+  background-color: green;
+}
+
+.box-red {
+  background-color: white;
+  border: 1px solid black;
+  padding: 20px;
+  margin: 5px;
+}
+
+.box-blue {
+  background-color: white;
+  border: 1px solid black;
+  padding: 20px;
+  margin: 5px;
+}
+
+.box-green {
+  background-color: white;
+  border: 1px solid black;
+  padding: 20px;
+  margin: 5px;
+}
