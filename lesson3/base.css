@@ -38,3 +38,17 @@ body {
 }
 
 /* 上の部分は気にせずここから書く */
+
+.content {
+  width: 700px;
+  height: 500px;
+  border: 1px solid black;
+  margin: auto;
+}
+
+img {
+  width: 700px;
+  height: 500px;
+  object-fit: cover;
+}
+

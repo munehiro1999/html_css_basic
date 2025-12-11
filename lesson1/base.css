@@ -38,3 +38,30 @@ body {
 }
 
 /* 上の部分は気にせずここから書く */
+body {
+  border: 1px solid black;
+  width: 500px;
+}
+
+.content {
+  border: 1px solid black;
+  width: 200px;
+  height: 300px;
+  margin: 3px;
+}
+
+.content p {
+  margin-top: 20px;
+}
+
+.content:first-child {
+  background-color: black;
+  color: white;
+  margin-bottom: -3px;
+}
+
+.content:last-child {
+  background-color: white;
+  color: black;
+  margin-bottom: 10px;
+}

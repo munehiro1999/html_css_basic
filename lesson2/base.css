@@ -38,3 +38,26 @@ body {
 }
 
 /* 上の部分は気にせずここから書く */
+
+.content {
+  width: 700px;
+  height: 500px;
+  border: 1px solid black;
+  margin: auto;
+}
+
+.box-red {
+  border: 1px solid black;
+  background-color: red;
+  width: 200px;
+  height: 100px;
+  margin-left: 350px;
+}
+
+.box-blue {
+  border: 1px solid black;
+  background-color: blue;
+  width: 200px;
+  height: 100px;
+  margin-top: 70px;
+}
